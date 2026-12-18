@@ -1,0 +1,17 @@
+{
+  "name": "aula-virtual-cde-itcha",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Aula virtual de 24 horas del CDE-ITCHA y la Iniciativa DINAMICA",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server/index.mjs",
+    "test": "node --test test/logic.test.mjs test/db.test.mjs"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^24.15.0"
+  }
+}

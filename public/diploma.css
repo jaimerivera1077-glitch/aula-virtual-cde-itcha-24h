@@ -1,0 +1,23 @@
+@page { size: letter landscape; margin: 0; }
+.dip { width: 279.4mm; height: 215.9mm; box-sizing: border-box; padding: 10mm; background: #fff; font-family: "Open Sans", "Liberation Sans", Arial, sans-serif; color: #222; position: relative; }
+.dip .marco { border: 4px solid #C4A43C; outline: 1px solid #1F3864; outline-offset: -10px; height: 100%; box-sizing: border-box; padding: 8mm 14mm 7mm; display: flex; flex-direction: column; align-items: center; text-align: center; }
+.dip .cab { display: flex; justify-content: space-between; align-items: center; width: 100%; }
+.dip .cab img.l { height: 24mm; }
+.dip .cab img.f { height: 18mm; max-width: 120mm; object-fit: contain; }
+.dip .emi { font: 700 14px Montserrat, "Liberation Sans", Arial, sans-serif; color: #2E558A; margin-top: 2mm; }
+.dip .peq { font-size: 13px; color: #5B6573; }
+.dip h1 { font: 800 46px Montserrat, "Liberation Sans", Arial, sans-serif; letter-spacing: 6px; color: #1F3864; margin: 1mm 0; }
+.dip .nom { font: 700 30px Montserrat, "Liberation Sans", Arial, sans-serif; color: #C4A43C; border-bottom: 1px solid #C9CFD8; min-width: 60%; padding: 1mm 4mm; margin: 1mm 0 3mm; }
+.dip .txt { font-size: 13.5px; max-width: 92%; line-height: 1.45; }
+.dip .datos { display: flex; gap: 18mm; margin: 4mm 0 0; }
+.dip .datos div { font-size: 11px; color: #5B6573; }
+.dip .datos b { display: block; font: 700 16px Montserrat, "Liberation Sans", Arial, sans-serif; color: #1F3864; }
+.dip .firmas { display: flex; justify-content: center; gap: 36mm; margin-top: auto; width: 100%; }
+.dip .firma { width: 78mm; display: flex; flex-direction: column; align-items: center; }
+.dip .firma .img { height: 16mm; display: flex; align-items: flex-end; justify-content: center; }
+.dip .firma .img img { max-height: 16mm; max-width: 68mm; }
+.dip .firma .linea { border-top: 1.5px solid #1F3864; width: 100%; padding-top: 1.5mm; font: 700 13px Montserrat, "Liberation Sans", Arial, sans-serif; color: #1F3864; }
+.dip .firma .cargo { font-size: 11px; color: #5B6573; }
+.dip .folio { font-size: 10.5px; color: #5B6573; margin-top: 3mm; }
+.dip.anulado .marco { position: relative; }
+.dip .sello-anulado { position: absolute; top: 46%; left: 50%; transform: translate(-50%, -50%) rotate(-12deg); border: 4px solid #B5452F; color: #B5452F; font: 800 28px Montserrat, Arial, sans-serif; letter-spacing: 3px; padding: 4px 14px; opacity: .85; }

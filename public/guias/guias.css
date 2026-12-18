@@ -1,0 +1,14 @@
+:root{--navy:#1F3864;--oro:#C4A43C;--linea:#C9CFD8;--gris:#5B6573}
+*{box-sizing:border-box}body{margin:0;font-family:"Open Sans",Arial,sans-serif;color:#1a1a1a;background:#F4F7FB;font-size:14px}
+header.top{background:var(--navy);color:#fff;display:flex;align-items:center;gap:12px;padding:8px 18px;border-bottom:4px solid var(--oro);flex-wrap:wrap}
+header.top img{height:42px;background:#fff;border-radius:50%;padding:2px}.t1{font:700 16px Montserrat,Arial,sans-serif}.t2{font-size:12px;opacity:.85}.sp{flex:1}
+.nb{color:#fff;border:1px solid #fff;border-radius:4px;padding:5px 10px;text-decoration:none;background:transparent;cursor:pointer;font:inherit;font-size:13px}
+main{max-width:1100px;margin:16px auto;padding:0 14px 24px}.card{background:#fff;border:1px solid var(--linea);border-radius:8px;padding:16px 18px;margin-bottom:14px}
+h1{font:700 20px Montserrat,Arial,sans-serif;color:var(--navy);margin:4px 0 10px}h2{font:700 16px Montserrat,Arial,sans-serif;color:var(--navy);margin:16px 0 6px}h3{font:700 14px Montserrat,Arial,sans-serif;color:var(--navy);margin:12px 0 6px}
+table.t{width:100%;border-collapse:collapse;font-size:13px;margin:6px 0 10px}table.t th{background:var(--navy);color:#fff;text-align:left;padding:6px}table.t td{border:1px solid var(--linea);padding:6px;vertical-align:top}
+table.f td.v{min-width:90px;height:26px;background:#fff}table.f td.k{background:#F2F5FA;font-weight:600}tr.blq td{background:#EAF0F8}tr.tot td{background:#F5EDD3}
+.muted{color:var(--gris);font-size:12.5px}.nota{background:#FFF8E5;border-left:4px solid var(--oro);padding:8px 10px;border-radius:4px}
+.estado{display:inline-block;background:#F5EDD3;color:#8A5A12;font-weight:700;border-radius:12px;padding:3px 12px}
+.btn{display:inline-block;background:var(--navy);color:#fff;border-radius:5px;padding:7px 12px;text-decoration:none;font-weight:600}.btn.sec{background:#fff;color:var(--navy);border:1px solid var(--navy)}
+a{color:#1F4E9A}.pie{text-align:center;color:var(--gris);font-size:12px;padding:8px 0 20px}
+@media print{header.top .nb,.no-print{display:none}body{background:#fff}.card{border:0;padding:0}main{margin:0;max-width:none}}

@@ -1,0 +1,913 @@
+{
+ "version": "2026-12-17",
+ "bloques": [
+  {
+   "num": "1",
+   "id": "B1",
+   "etapa": null,
+   "nombre": "Inducción y fundamentos",
+   "color": "#1F3864",
+   "objetivo": "Que la persona participante conozca la ruta del curso, las reglas de cómputo de horas, el papel del tutor, el registro de horas prácticas y las herramientas transversales del expediente que usará en los tres bloques siguientes.",
+   "nota_horas": "Bloque de orientación de unos 45 minutos (video de 15 minutos y lectura de dos guías). No suma horas al cómputo de 24.",
+   "modulos": [
+    {
+     "num": "1.1",
+     "item": "V0",
+     "tipo": "video",
+     "modalidad": "orientacion",
+     "horas": 0,
+     "titulo": "Inducción al curso y uso del aula virtual",
+     "video": "V0",
+     "producto": "Confirmación en el aula de que vio la inducción.",
+     "verifica": "El tutor acredita la inducción. No suma horas.",
+     "herramientas": [],
+     "quiz": null,
+     "contenidos": [
+      "Apertura: Bienvenida al componente virtual de la transferencia metodológica del Centro de Desarrollo Empresarial del ITCHA. En este curso completará 24 horas, 8 por cada etapa: Creación, Formalización y Consolidación.",
+      "Por qué 24 horas virtuales: Los términos de referencia piden 48 horas de transferencia, 16 por etapa. Usted ya cursó 24 horas presenciales. Aquí completa las otras 24, aplicando la metodología con emprendedores y empresarios reales.",
+      "La ruta de 24 horas: Cada etapa sigue el mismo orden: un video, dos actividades, un taller aplicado y, en las dos primeras etapas, una práctica de campo. El aula muestra el ítem siguiente cuando el anterior está acreditado.",
+      "Reglas de cómputo: Cada video acredita 2 horas, que incluyen la lectura del manual y la guía de estudio. Cada actividad acredita 1 hora. El taller suma 10 horas en las tres etapas y la práctica de campo 2 horas.",
+      "El papel del tutor: El tutor evaluador registra todos sus avances: marca los videos vistos, califica las actividades, anota las notas de los cuestionarios y verifica la evidencia de los talleres y de la práctica de campo.",
+      "Cómo usar el aula: Ingrese con su correo o código. En cada ítem encontrará el video o las instrucciones, la herramienta que debe usar y el campo para el enlace de su entrega.",
+      "Diploma: Cuando complete 24 de 24 horas con los tres cuestionarios aprobados, el aula emitirá su diploma de inmediato, con folio y fecha.",
+      "Cierre: Empiece por la etapa de Creación. Ante cualquier duda, escriba a su tutor desde el aula."
+     ],
+     "teoricas": [
+      "Ver el video de inducción completo (15 minutos).",
+      "Pulsar en el ítem V0 «Ya vi el video y completé la guía de estudio»."
+     ],
+     "practicas": [],
+     "criterios": [
+      "El tutor confirma la solicitud del ítem V0."
+     ],
+     "guia": "/guias/modulo-1-1.html",
+     "guion": "/videos/guion_V0.html"
+    },
+    {
+     "num": "1.2",
+     "item": null,
+     "tipo": "lectura",
+     "modalidad": "orientacion",
+     "horas": 0,
+     "titulo": "Ruta del curso, reglas de cómputo y uso del aula",
+     "producto": "Lectura confirmada en el aula.",
+     "verifica": "El aula registra la fecha de la confirmación.",
+     "herramientas": [],
+     "quiz": null,
+     "contenidos": [
+      "Estructura del curso: 4 bloques, 15 módulos acreditables y 24 horas (12 teóricas y 12 prácticas).",
+      "Horas teóricas: videos (2 horas cada uno, con la lectura del manual y la guía) y actividades de aplicación (1 hora cada una).",
+      "Horas prácticas: talleres con emprendedores o empresarios, asesorías acompañadas y prácticas de campo.",
+      "Autorregistro de horas prácticas: la persona participante declara fecha, actividad, emprendedor atendido, horas y evidencia; las horas suman al indicador desde que se registran y el tutor las valida después.",
+      "Cuestionarios C1, C2 y C3: 10 preguntas, dos intentos y nota mínima de 7/10.",
+      "Rúbrica de actividades: cuatro criterios, mínimo orientativo de 11 sobre 16.",
+      "Diploma: se emite cuando el tutor valida las 24 horas y las tres notas oficiales están en 7 o más."
+     ],
+     "teoricas": [
+      "Leer esta guía y el índice del curso.",
+      "Revisar el panel «Mi avance» y el formulario de horas prácticas."
+     ],
+     "practicas": [],
+     "criterios": [
+      "Lectura confirmada con el botón «Confirmo la lectura de esta guía»."
+     ],
+     "guia": "/guias/modulo-1-2.html"
+    },
+    {
+     "num": "1.3",
+     "item": null,
+     "tipo": "lectura",
+     "modalidad": "orientacion",
+     "horas": 0,
+     "titulo": "Herramientas transversales del expediente (CH-7 y CH-9)",
+     "producto": "Lectura confirmada en el aula.",
+     "verifica": "El aula registra la fecha de la confirmación.",
+     "herramientas": [
+      "CH-7",
+      "CH-9"
+     ],
+     "quiz": null,
+     "contenidos": [
+      "CH-7 Registro de expedientes y seguimiento de cartera: Llevar el control de los casos atendidos, su etapa, el asesor responsable, las atenciones y los indicadores de resultado.",
+      "CH-9 Lista de asistencia de taller y asesoría: Dejar constancia de la asistencia a reuniones de validación y asesorías, con autorización de uso de datos.",
+      "Código de expediente con el formato CDE-ITCHA-AAAA-NNN y estados activo, derivado o cerrado.",
+      "Uso de datos personales solo para el seguimiento del CDE-ITCHA y en forma agregada."
+     ],
+     "teoricas": [
+      "Revisar las plantillas CH-7 y CH-9 y su hoja en el archivo Excel de la caja de herramientas."
+     ],
+     "practicas": [],
+     "criterios": [
+      "Lectura confirmada con el botón «Confirmo la lectura de esta guía»."
+     ],
+     "guia": "/guias/modulo-1-3.html"
+    }
+   ],
+   "horas_teoricas": 0,
+   "horas_practicas": 0
+  },
+  {
+   "num": "2",
+   "id": "B2",
+   "etapa": "E1",
+   "nombre": "Creación",
+   "color": "#2E558A",
+   "objetivo": "Que el participante aplique la ruta de atención de la etapa de Creación: diagnóstico de la idea, perfil emprendedor y lienzo de modelo de negocio, y abra el expediente del caso.",
+   "nota_horas": "8 horas: 4 teóricas y 4 prácticas (horas 1–8 de la ruta).",
+   "modulos": [
+    {
+     "num": "2.1",
+     "item": "V1",
+     "tipo": "video",
+     "modalidad": "teorica",
+     "horas": 2,
+     "titulo": "Ruta de atención en la etapa de Creación",
+     "producto": "Registro de reproducción completa en la plataforma.",
+     "verifica": "Tutor marca «Visto» con fecha.",
+     "herramientas": [],
+     "quiz": null,
+     "check": null,
+     "detalle": "Diagnóstico de la idea de negocio, perfil emprendedor y lienzo de modelo de negocio.",
+     "video": "V1",
+     "contenidos": [
+      "Apertura y objetivo: En esta etapa aprenderá a recibir a una persona con una idea o un negocio que empieza, a diagnosticar su situación, a ordenar su modelo de negocio y a abrir su expediente en el CDE.",
+      "Quién llega a esta etapa: Del diagnóstico de 87 negocios de Chalatenango, uno de cada cuatro está en etapa inicial y la mayoría vende hasta 500 dólares al mes o todavía no vende.",
+      "Ruta de atención: La ruta tiene cinco pasos: ingreso, diagnóstico inicial, lienzo de modelo de negocio, validación con clientes y apertura del expediente con el próximo paso.",
+      "Ficha de diagnóstico inicial: La ficha registra los datos del negocio, su situación, el perfil emprendedor y las necesidades prioritarias. Al final, el asesor asigna la etapa y justifica la decisión con los datos registrados.",
+      "Perfil emprendedor: El perfil no califica a la persona: identifica qué competencias apoyar. Pregunte por ejemplos concretos antes de asignar el nivel.",
+      "Lienzo de modelo de negocio: Empiece por los clientes y la propuesta de valor. Después complete canales, relación e ingresos; por último, recursos, actividades, socios y costos.",
+      "Validación con emprendedores: En el taller T1 aplicará la ficha y el lienzo con dos o tres emprendedores reales. Registre lo que ellos dicen, no lo que usted supone.",
+      "Expediente y cierre: Cada caso se abre con un código en el registro de expedientes. Ahora realice las actividades A1 y A2 y el cuestionario de la etapa."
+     ],
+     "teoricas": [
+      "Ver el video V1 () y tomar notas de cada segmento.",
+      "Leer la guía didáctica del bloque y las plantillas que se presentan en el video.",
+      "Pulsar «Ya vi el video y completé la guía de estudio» en el ítem V1."
+     ],
+     "practicas": [],
+     "criterios": [
+      "Video visto y guía de estudio completada; el tutor marca «Visto» con fecha."
+     ],
+     "guia": "/guias/modulo-2-1.html",
+     "guion": "/videos/guion_V1.html"
+    },
+    {
+     "num": "2.2",
+     "item": "A1",
+     "tipo": "actividad",
+     "modalidad": "teorica",
+     "horas": 1,
+     "titulo": "Ficha de diagnóstico inicial aplicada a un caso",
+     "producto": "Ficha CH-1 completa.",
+     "verifica": "Tutor califica con la rúbrica y marca «Aprobada».",
+     "herramientas": [
+      "CH-1"
+     ],
+     "quiz": null,
+     "check": null,
+     "detalle": "Aplicar la ficha de diagnóstico inicial (herramienta CH-1) a un caso real o simulado y subir la ficha completa.",
+     "contenidos": [
+      "Propósito de la ficha de diagnóstico inicial en la primera atención.",
+      "Secciones de la ficha CH-1: datos generales, tiempo de operación, ventas, registros, perfil emprendedor, necesidades prioritarias y etapa asignada.",
+      "Criterios para asignar la etapa (Creación, Formalización o Consolidación) y justificarla."
+     ],
+     "teoricas": [
+      "Aplicar la ficha CH-1 a un caso real o simulado.",
+      "Subir la ficha completa en el ítem A1."
+     ],
+     "practicas": [],
+     "criterios": [
+      "Completitud: Todos los campos de la herramienta están llenos con información del caso.",
+      "Aplicación al caso: La herramienta se aplicó a un negocio concreto y los datos son coherentes con ese negocio.",
+      "Análisis: Las conclusiones o decisiones se derivan de los datos registrados.",
+      "Evidencia y presentación: El archivo es legible, está identificado y se subió en el formato pedido.",
+      "Puntaje mínimo orientativo de 11 sobre 16 y ningún criterio en nivel 1."
+     ],
+     "guia": "/guias/modulo-2-2.html"
+    },
+    {
+     "num": "2.3",
+     "item": "A2",
+     "tipo": "actividad",
+     "modalidad": "teorica",
+     "horas": 1,
+     "titulo": "Lienzo de modelo de negocio y cuestionario de la etapa",
+     "producto": "Lienzo CH-2 y cuestionario C1.",
+     "verifica": "Rúbrica aprobada y cuestionario con nota mínima 7/10.",
+     "herramientas": [
+      "CH-2"
+     ],
+     "quiz": "Q1",
+     "check": null,
+     "detalle": "Completar el lienzo (CH-2) del mismo caso y responder el cuestionario de 10 preguntas de la etapa de Creación.",
+     "contenidos": [
+      "Los nueve bloques del lienzo de modelo de negocio (CH-2).",
+      "Preguntas guía para completar el lienzo con la persona emprendedora.",
+      "Relación entre propuesta de valor, segmentos de clientes, canales, ingresos y costos."
+     ],
+     "teoricas": [
+      "Completar el lienzo CH-2 del mismo caso de A1.",
+      "Responder el cuestionario C1 de la etapa de Creación."
+     ],
+     "practicas": [],
+     "criterios": [
+      "Completitud: Todos los campos de la herramienta están llenos con información del caso.",
+      "Aplicación al caso: La herramienta se aplicó a un negocio concreto y los datos son coherentes con ese negocio.",
+      "Análisis: Las conclusiones o decisiones se derivan de los datos registrados.",
+      "Evidencia y presentación: El archivo es legible, está identificado y se subió en el formato pedido.",
+      "Puntaje mínimo orientativo de 11 sobre 16 y ningún criterio en nivel 1.",
+      "Cuestionario Cuestionario C1 con nota mínima de 7/10 (dos intentos)."
+     ],
+     "guia": "/guias/modulo-2-3.html"
+    },
+    {
+     "num": "2.4",
+     "item": "T1",
+     "tipo": "taller",
+     "modalidad": "practica",
+     "horas": 3,
+     "titulo": "Taller aplicado: validación con 2 o 3 emprendedores",
+     "producto": "Lista de asistencia (CH-9), fichas CH-1 y CH-2 aplicadas y bitácora de validación (CH-8).",
+     "verifica": "Tutor evaluador verifica la evidencia y marca el check.",
+     "herramientas": [
+      "CH-1",
+      "CH-2",
+      "CH-8",
+      "CH-9"
+     ],
+     "quiz": null,
+     "check": "Reunión de validación con emprendedores realizada",
+     "detalle": "Hora 5: preparar la reunión y convocar de 2 a 3 emprendedores reales. Horas 6 y 7: reunión de validación de 2 horas en la que se aplican la ficha CH-1 y el lienzo CH-2 y se registran observaciones.",
+     "contenidos": [
+      "Preparación y convocatoria de 2 a 3 emprendedores reales.",
+      "Conducción de una reunión de validación de 2 horas.",
+      "Registro de hallazgos y ajustes en la bitácora de validación (CH-8)."
+     ],
+     "teoricas": [],
+     "practicas": [
+      "Hora 5: preparar la reunión y convocar.",
+      "Horas 6 y 7: aplicar CH-1 y CH-2 con los emprendedores y registrar observaciones.",
+      "Registrar las horas en «Registrar horas prácticas» con el nombre de los emprendedores atendidos."
+     ],
+     "criterios": [
+      "Evidencia completa: Lista de asistencia (CH-9), fichas CH-1 y CH-2 aplicadas y bitácora de validación (CH-8).",
+      "Horas declaradas en el autorregistro con fecha, actividad y emprendedor atendido.",
+      "El tutor verifica la evidencia y marca el check «Reunión de validación con emprendedores realizada»."
+     ],
+     "guia": "/guias/modulo-2-4.html"
+    },
+    {
+     "num": "2.5",
+     "item": "C1",
+     "tipo": "campo",
+     "modalidad": "practica",
+     "horas": 1,
+     "titulo": "Práctica de campo: registro del expediente",
+     "producto": "Fila del registro CH-7 con código de expediente.",
+     "verifica": "Tutor evaluador verifica y marca el check.",
+     "herramientas": [
+      "CH-7"
+     ],
+     "quiz": null,
+     "check": "Expediente abierto y registrado",
+     "detalle": "Abrir el expediente de uno de los casos atendidos en el registro de expedientes (CH-7).",
+     "contenidos": [
+      "Apertura del expediente y asignación de código.",
+      "Registro del caso en CH-7 con etapa, asesor y próxima atención."
+     ],
+     "teoricas": [],
+     "practicas": [
+      "Abrir el expediente de uno de los casos atendidos en CH-7.",
+      "Registrar 1 hora práctica con la fila del registro como evidencia."
+     ],
+     "criterios": [
+      "Evidencia completa: Fila del registro CH-7 con código de expediente.",
+      "Horas declaradas en el autorregistro con fecha, actividad y emprendedor atendido.",
+      "El tutor verifica la evidencia y marca el check «Expediente abierto y registrado»."
+     ],
+     "guia": "/guias/modulo-2-5.html"
+    }
+   ],
+   "horas_teoricas": 4,
+   "horas_practicas": 4
+  },
+  {
+   "num": "3",
+   "id": "B3",
+   "etapa": "E2",
+   "nombre": "Formalización",
+   "color": "#1F7A6B",
+   "objetivo": "Que el participante oriente a un negocio en operación sobre los trámites de formalización y prepare con él la hoja de ruta, el plan de negocio básico y la carpeta de requisitos.",
+   "nota_horas": "8 horas: 4 teóricas y 4 prácticas (horas 9–16 de la ruta).",
+   "modulos": [
+    {
+     "num": "3.1",
+     "item": "V2",
+     "tipo": "video",
+     "modalidad": "teorica",
+     "horas": 2,
+     "titulo": "Ruta de formalización de la MIPYME",
+     "producto": "Registro de reproducción completa en la plataforma.",
+     "verifica": "Tutor marca «Visto» con fecha.",
+     "herramientas": [],
+     "quiz": null,
+     "check": null,
+     "detalle": "Registro de Comercio (CNR), NIT y NRC (Ministerio de Hacienda), permisos de la alcaldía, inscripción en ISSS y AFP, permisos sectoriales, y diferencias entre persona natural y persona jurídica.",
+     "video": "V2",
+     "contenidos": [
+      "Apertura y objetivo: En esta etapa orientará a un negocio que ya vende sobre los trámites que necesita y preparará con él un plan de negocio básico.",
+      "Situación en Chalatenango: Dos de cada tres negocios encuestados operan sin registro tributario y pocos usan software contable o factura electrónica.",
+      "Persona natural o persona jurídica: En la persona natural, el propietario responde con su patrimonio. En la persona jurídica, la sociedad tiene patrimonio propio. La elección define el orden de los trámites.",
+      "Registros tributarios y mercantiles: El NIT y el registro de contribuyente de IVA se gestionan en el Ministerio de Hacienda; para personas naturales, el DUI homologado funciona como NIT. La matrícula de empresa se inscribe en el Registro de Comercio del Centro Nacional de Registros.",
+      "Alcaldía, ISSS, AFP y permisos sectoriales: La alcaldía otorga la inscripción y el permiso de funcionamiento. Si el negocio contrata personal, se inscribe como patrono en el ISSS y en una AFP. Algunas actividades requieren permisos sanitarios o ambientales.",
+      "Hoja de ruta de formalización: Ordene los trámites según su dependencia. Verifique requisitos, costos y plazos con cada institución al momento de la asesoría.",
+      "Plan de negocio básico: Calcule el costo unitario, fije el precio y obtenga el punto de equilibrio: costos fijos entre el margen unitario. El flujo de caja de seis meses muestra si habrá faltantes de efectivo.",
+      "Taller, campo y cierre: En el taller T2 acompañará una asesoría de formalización, y en el campo armará la carpeta del primer trámite. Ahora realice A3, A4 y el cuestionario de la etapa."
+     ],
+     "teoricas": [
+      "Ver el video V2 () y tomar notas de cada segmento.",
+      "Leer la guía didáctica del bloque y las plantillas que se presentan en el video.",
+      "Pulsar «Ya vi el video y completé la guía de estudio» en el ítem V2."
+     ],
+     "practicas": [],
+     "criterios": [
+      "Video visto y guía de estudio completada; el tutor marca «Visto» con fecha."
+     ],
+     "guia": "/guias/modulo-3-1.html",
+     "guion": "/videos/guion_V2.html"
+    },
+    {
+     "num": "3.2",
+     "item": "A3",
+     "tipo": "actividad",
+     "modalidad": "teorica",
+     "horas": 1,
+     "titulo": "Hoja de ruta de formalización con lista de verificación",
+     "producto": "Hoja de ruta CH-3 completa.",
+     "verifica": "Tutor califica con la rúbrica y marca «Aprobada».",
+     "herramientas": [
+      "CH-3"
+     ],
+     "quiz": null,
+     "check": null,
+     "detalle": "Elaborar la hoja de ruta de formalización (CH-3) de un caso, con trámites, orden, institución, costo estimado y plazo.",
+     "contenidos": [
+      "Diferencias entre persona natural y persona jurídica.",
+      "Trámites, institución, dependencia entre pasos, requisitos, costo estimado y plazo en la hoja de ruta CH-3.",
+      "Verificación de requisitos y costos con cada institución al momento de la asesoría."
+     ],
+     "teoricas": [
+      "Elaborar la hoja de ruta CH-3 de un caso.",
+      "Subir la hoja de ruta completa en el ítem A3."
+     ],
+     "practicas": [],
+     "criterios": [
+      "Completitud: Todos los campos de la herramienta están llenos con información del caso.",
+      "Aplicación al caso: La herramienta se aplicó a un negocio concreto y los datos son coherentes con ese negocio.",
+      "Análisis: Las conclusiones o decisiones se derivan de los datos registrados.",
+      "Evidencia y presentación: El archivo es legible, está identificado y se subió en el formato pedido.",
+      "Puntaje mínimo orientativo de 11 sobre 16 y ningún criterio en nivel 1."
+     ],
+     "guia": "/guias/modulo-3-2.html"
+    },
+    {
+     "num": "3.3",
+     "item": "A4",
+     "tipo": "actividad",
+     "modalidad": "teorica",
+     "horas": 1,
+     "titulo": "Plan de negocio básico en Excel y cuestionario de la etapa",
+     "producto": "Archivo CH-4 y cuestionario C2.",
+     "verifica": "Rúbrica aprobada y cuestionario con nota mínima 7/10.",
+     "herramientas": [
+      "CH-4"
+     ],
+     "quiz": "Q2",
+     "check": null,
+     "detalle": "Completar en la hoja de cálculo CH-4 los costos, el punto de equilibrio y el flujo de caja de 6 meses del caso, y responder el cuestionario de 10 preguntas de Formalización.",
+     "contenidos": [
+      "Costo variable unitario, precio, margen de contribución y costos fijos.",
+      "Punto de equilibrio en unidades por mes.",
+      "Flujo de caja de seis meses (hoja CH-4 del archivo Excel)."
+     ],
+     "teoricas": [
+      "Completar la hoja CH-4 del caso.",
+      "Responder el cuestionario C2 de Formalización."
+     ],
+     "practicas": [],
+     "criterios": [
+      "Completitud: Todos los campos de la herramienta están llenos con información del caso.",
+      "Aplicación al caso: La herramienta se aplicó a un negocio concreto y los datos son coherentes con ese negocio.",
+      "Análisis: Las conclusiones o decisiones se derivan de los datos registrados.",
+      "Evidencia y presentación: El archivo es legible, está identificado y se subió en el formato pedido.",
+      "Puntaje mínimo orientativo de 11 sobre 16 y ningún criterio en nivel 1.",
+      "Cuestionario Cuestionario C2 con nota mínima de 7/10 (dos intentos)."
+     ],
+     "guia": "/guias/modulo-3-3.html"
+    },
+    {
+     "num": "3.4",
+     "item": "T2",
+     "tipo": "taller",
+     "modalidad": "practica",
+     "horas": 3,
+     "titulo": "Taller aplicado: acompañamiento de una asesoría de formalización",
+     "producto": "Hoja de ruta CH-3 revisada con el emprendedor y lista de asistencia (CH-9).",
+     "verifica": "Tutor evaluador verifica la evidencia y marca el check.",
+     "herramientas": [
+      "CH-3",
+      "CH-9"
+     ],
+     "quiz": null,
+     "check": "Asesoría de formalización acompañada",
+     "detalle": "Hora 13: revisar la documentación del negocio. Horas 14 y 15: acompañar una asesoría de formalización con el emprendedor, usando la hoja de ruta CH-3.",
+     "contenidos": [
+      "Revisión de la documentación del negocio.",
+      "Acompañamiento de una asesoría de formalización con la hoja de ruta CH-3."
+     ],
+     "teoricas": [],
+     "practicas": [
+      "Hora 13: revisar la documentación del negocio.",
+      "Horas 14 y 15: acompañar la asesoría y registrar la asistencia en CH-9.",
+      "Registrar las horas en el autorregistro."
+     ],
+     "criterios": [
+      "Evidencia completa: Hoja de ruta CH-3 revisada con el emprendedor y lista de asistencia (CH-9).",
+      "Horas declaradas en el autorregistro con fecha, actividad y emprendedor atendido.",
+      "El tutor verifica la evidencia y marca el check «Asesoría de formalización acompañada»."
+     ],
+     "guia": "/guias/modulo-3-4.html"
+    },
+    {
+     "num": "3.5",
+     "item": "C2",
+     "tipo": "campo",
+     "modalidad": "practica",
+     "horas": 1,
+     "titulo": "Práctica de campo: carpeta de formalización",
+     "producto": "Carpeta con lista de requisitos marcada.",
+     "verifica": "Tutor evaluador verifica y marca el check.",
+     "herramientas": [
+      "CH-3"
+     ],
+     "quiz": null,
+     "check": "Carpeta de formalización armada",
+     "detalle": "Armar con el emprendedor la carpeta de requisitos (física o digital) para el primer trámite priorizado.",
+     "contenidos": [
+      "Requisitos del primer trámite priorizado.",
+      "Armado de la carpeta física o digital con la persona emprendedora."
+     ],
+     "teoricas": [],
+     "practicas": [
+      "Armar la carpeta de requisitos con la lista marcada.",
+      "Registrar 1 hora práctica con la carpeta como evidencia."
+     ],
+     "criterios": [
+      "Evidencia completa: Carpeta con lista de requisitos marcada.",
+      "Horas declaradas en el autorregistro con fecha, actividad y emprendedor atendido.",
+      "El tutor verifica la evidencia y marca el check «Carpeta de formalización armada»."
+     ],
+     "guia": "/guias/modulo-3-5.html"
+    }
+   ],
+   "horas_teoricas": 4,
+   "horas_practicas": 4
+  },
+  {
+   "num": "4",
+   "id": "B4",
+   "etapa": "E3",
+   "nombre": "Consolidación y cierre",
+   "color": "#8A5A12",
+   "objetivo": "Que el participante aplique el diagnóstico de madurez empresarial, formule un plan de mejora de 90 días con indicadores y lo valide con empresarios.",
+   "nota_horas": "8 horas: 4 teóricas y 4 prácticas (horas 17–24 de la ruta).",
+   "modulos": [
+    {
+     "num": "4.1",
+     "item": "V3",
+     "tipo": "video",
+     "modalidad": "teorica",
+     "horas": 2,
+     "titulo": "Consolidación y crecimiento de la MIPYME",
+     "producto": "Registro de reproducción completa en la plataforma.",
+     "verifica": "Tutor marca «Visto» con fecha.",
+     "herramientas": [],
+     "quiz": null,
+     "check": null,
+     "detalle": "Diagnóstico empresarial, plan de mejora, opciones de financiamiento y vinculación proveedor-comprador según la estrategia del Producto 1.",
+     "video": "V3",
+     "contenidos": [
+      "Apertura y objetivo: En esta etapa trabajará con negocios formales que buscan crecer o venderles a empresas e instituciones.",
+      "Situación en Chalatenango: La mayoría de los negocios vende solo al consumidor final. Para venderles a empresas, la barrera más citada son los plazos de pago de 30 a 90 días.",
+      "Diagnóstico de madurez: El diagnóstico mide seis áreas en una escala de 1 a 4. El perfil muestra dónde están las brechas que limitan el crecimiento.",
+      "Causa raíz y priorización: Antes de definir una acción, pregunte por qué ocurre la brecha hasta llegar a una causa que el negocio pueda cambiar. Priorice las acciones de alto impacto y bajo esfuerzo.",
+      "Plan de mejora de 90 días: Cada acción lleva responsable, fecha, indicador, línea base, meta y fuente de verificación. El avance se revisa a los 30, 60 y 90 días.",
+      "Financiamiento: Antes de orientar una solicitud de crédito, verifique con el flujo de caja que la cuota es pagable y que el destino del crédito responde al plan.",
+      "Vinculación proveedor-comprador: Según la estrategia del Producto 1, el CDE prepara al negocio para cumplir lo que pide el comprador: volumen, calidad, plazos, condiciones de pago y factura electrónica.",
+      "Taller integrador y cierre: En el taller T3 presentará los planes de mejora a dos o tres empresarios y registrará sus observaciones. Con ese taller completa sus 24 horas."
+     ],
+     "teoricas": [
+      "Ver el video V3 () y tomar notas de cada segmento.",
+      "Leer la guía didáctica del bloque y las plantillas que se presentan en el video.",
+      "Pulsar «Ya vi el video y completé la guía de estudio» en el ítem V3."
+     ],
+     "practicas": [],
+     "criterios": [
+      "Video visto y guía de estudio completada; el tutor marca «Visto» con fecha."
+     ],
+     "guia": "/guias/modulo-4-1.html",
+     "guion": "/videos/guion_V3.html"
+    },
+    {
+     "num": "4.2",
+     "item": "A5",
+     "tipo": "actividad",
+     "modalidad": "teorica",
+     "horas": 1,
+     "titulo": "Diagnóstico de madurez empresarial",
+     "producto": "Diagnóstico CH-5 con puntajes y perfil.",
+     "verifica": "Tutor califica con la rúbrica y marca «Aprobada».",
+     "herramientas": [
+      "CH-5"
+     ],
+     "quiz": null,
+     "check": null,
+     "detalle": "Aplicar el diagnóstico de madurez (CH-5) a un negocio formal e interpretar el perfil por área.",
+     "contenidos": [
+      "Seis áreas del diagnóstico de madurez CH-5: comercial, operaciones, finanzas, talento humano, formalidad y gestión digital.",
+      "Niveles 1 a 4 y puntaje por área como promedio de sus criterios.",
+      "Lectura del perfil y ubicación de brechas."
+     ],
+     "teoricas": [
+      "Aplicar CH-5 a un negocio formal.",
+      "Interpretar el perfil por área y subir el diagnóstico en A5."
+     ],
+     "practicas": [],
+     "criterios": [
+      "Completitud: Todos los campos de la herramienta están llenos con información del caso.",
+      "Aplicación al caso: La herramienta se aplicó a un negocio concreto y los datos son coherentes con ese negocio.",
+      "Análisis: Las conclusiones o decisiones se derivan de los datos registrados.",
+      "Evidencia y presentación: El archivo es legible, está identificado y se subió en el formato pedido.",
+      "Puntaje mínimo orientativo de 11 sobre 16 y ningún criterio en nivel 1."
+     ],
+     "guia": "/guias/modulo-4-2.html"
+    },
+    {
+     "num": "4.3",
+     "item": "A6",
+     "tipo": "actividad",
+     "modalidad": "teorica",
+     "horas": 1,
+     "titulo": "Plan de mejora de 90 días con indicadores y cuestionario de la etapa",
+     "producto": "Plan CH-6 y cuestionario C3.",
+     "verifica": "Rúbrica aprobada y cuestionario con nota mínima 7/10.",
+     "herramientas": [
+      "CH-10",
+      "CH-6"
+     ],
+     "quiz": "Q3",
+     "check": null,
+     "detalle": "Analizar la brecha principal con la ficha de causa raíz (CH-10), formular el plan de mejora de 90 días (CH-6) y responder el cuestionario de 10 preguntas de Consolidación.",
+     "contenidos": [
+      "Análisis de causa raíz con cinco porqués (CH-10).",
+      "Plan de mejora de 90 días con responsable, fechas, indicador, línea base y meta (CH-6).",
+      "Priorización con la matriz impacto-esfuerzo."
+     ],
+     "teoricas": [
+      "Analizar la brecha principal con CH-10.",
+      "Formular el plan CH-6 y responder el cuestionario C3."
+     ],
+     "practicas": [],
+     "criterios": [
+      "Completitud: Todos los campos de la herramienta están llenos con información del caso.",
+      "Aplicación al caso: La herramienta se aplicó a un negocio concreto y los datos son coherentes con ese negocio.",
+      "Análisis: Las conclusiones o decisiones se derivan de los datos registrados.",
+      "Evidencia y presentación: El archivo es legible, está identificado y se subió en el formato pedido.",
+      "Puntaje mínimo orientativo de 11 sobre 16 y ningún criterio en nivel 1.",
+      "Cuestionario Cuestionario C3 con nota mínima de 7/10 (dos intentos)."
+     ],
+     "guia": "/guias/modulo-4-3.html"
+    },
+    {
+     "num": "4.4",
+     "item": "T3a",
+     "tipo": "taller",
+     "modalidad": "practica",
+     "horas": 3,
+     "titulo": "Taller integrador: validación del plan de mejora con 2 o 3 empresarios",
+     "producto": "Lista de asistencia (CH-9), planes valorados y bitácora de validación (CH-8); ficha cliente-proveedor (CH-11) cuando aplique.",
+     "verifica": "Tutor evaluador verifica la evidencia y marca el check.",
+     "herramientas": [
+      "CH-6",
+      "CH-8",
+      "CH-9",
+      "CH-11"
+     ],
+     "quiz": null,
+     "check": "Validación de plan de mejora con empresarios",
+     "detalle": "Hora 21: preparar la sesión. Horas 22 y 23: presentar los planes de mejora a 2 o 3 empresarios y recoger su valoración.",
+     "contenidos": [
+      "Preparación de la sesión de validación.",
+      "Presentación de planes de mejora a 2 o 3 empresarios.",
+      "Ficha cliente-proveedor (CH-11) cuando el plan apunta a vender a empresas o instituciones."
+     ],
+     "teoricas": [],
+     "practicas": [
+      "Hora 21: preparar la sesión.",
+      "Horas 22 y 23: presentar los planes y recoger la valoración en CH-8.",
+      "Registrar las horas en el autorregistro."
+     ],
+     "criterios": [
+      "Evidencia completa: Lista de asistencia (CH-9), planes valorados y bitácora de validación (CH-8); ficha cliente-proveedor (CH-11) cuando aplique.",
+      "Horas declaradas en el autorregistro con fecha, actividad y emprendedor atendido.",
+      "El tutor verifica la evidencia y marca el check «Validación de plan de mejora con empresarios»."
+     ],
+     "guia": "/guias/modulo-4-4.html"
+    },
+    {
+     "num": "4.5",
+     "item": "T3b",
+     "tipo": "taller",
+     "modalidad": "practica",
+     "horas": 1,
+     "titulo": "Taller integrador: registro de observaciones y cierre",
+     "producto": "Bitácora de validación (CH-8) con observaciones y plan CH-6 ajustado.",
+     "verifica": "Tutor evaluador verifica y marca el check.",
+     "herramientas": [
+      "CH-6",
+      "CH-8",
+      "CH-7"
+     ],
+     "quiz": null,
+     "check": "Observaciones registradas",
+     "detalle": "Hora 24: registrar las observaciones de los empresarios, los ajustes al plan y el cierre del caso.",
+     "contenidos": [
+      "Registro de observaciones de los empresarios.",
+      "Ajuste del plan CH-6 y cierre del caso en CH-7."
+     ],
+     "teoricas": [],
+     "practicas": [
+      "Hora 24: registrar observaciones, ajustes y cierre.",
+      "Registrar 1 hora práctica."
+     ],
+     "criterios": [
+      "Evidencia completa: Bitácora de validación (CH-8) con observaciones y plan CH-6 ajustado.",
+      "Horas declaradas en el autorregistro con fecha, actividad y emprendedor atendido.",
+      "El tutor verifica la evidencia y marca el check «Observaciones registradas»."
+     ],
+     "guia": "/guias/modulo-4-5.html"
+    }
+   ],
+   "horas_teoricas": 4,
+   "horas_practicas": 4
+  }
+ ],
+ "total_teoricas": 12,
+ "total_practicas": 12,
+ "guiones": {
+  "V0": {
+   "id": "V0",
+   "titulo": "Inducción al curso y uso del aula virtual",
+   "escaleta": [
+    {
+     "minuto": "00:00–01:00",
+     "segmento": "Apertura",
+     "pantalla": "Logotipos ITCHA e Iniciativa DINAMICA; título del curso.",
+     "narracion": "Bienvenida al componente virtual de la transferencia metodológica del Centro de Desarrollo Empresarial del ITCHA. En este curso completará 24 horas, 8 por cada etapa: Creación, Formalización y Consolidación."
+    },
+    {
+     "minuto": "01:00–03:00",
+     "segmento": "Por qué 24 horas virtuales",
+     "pantalla": "Tabla 8 + 8 = 16 horas por etapa.",
+     "narracion": "Los términos de referencia piden 48 horas de transferencia, 16 por etapa. Usted ya cursó 24 horas presenciales. Aquí completa las otras 24, aplicando la metodología con emprendedores y empresarios reales."
+    },
+    {
+     "minuto": "03:00–06:00",
+     "segmento": "La ruta de 24 horas",
+     "pantalla": "Figura de la ruta hora por hora.",
+     "narracion": "Cada etapa sigue el mismo orden: un video, dos actividades, un taller aplicado y, en las dos primeras etapas, una práctica de campo. El aula muestra el ítem siguiente cuando el anterior está acreditado."
+    },
+    {
+     "minuto": "06:00–08:30",
+     "segmento": "Reglas de cómputo",
+     "pantalla": "Tarjetas: video 2 h, actividad 1 h, taller 10 h, campo 2 h.",
+     "narracion": "Cada video acredita 2 horas, que incluyen la lectura del manual y la guía de estudio. Cada actividad acredita 1 hora. El taller suma 10 horas en las tres etapas y la práctica de campo 2 horas."
+    },
+    {
+     "minuto": "08:30–10:30",
+     "segmento": "El papel del tutor",
+     "pantalla": "Captura de la vista del tutor.",
+     "narracion": "El tutor evaluador registra todos sus avances: marca los videos vistos, califica las actividades, anota las notas de los cuestionarios y verifica la evidencia de los talleres y de la práctica de campo."
+    },
+    {
+     "minuto": "10:30–12:30",
+     "segmento": "Cómo usar el aula",
+     "pantalla": "Captura de la vista del participante: ruta, barras, ítem abierto.",
+     "narracion": "Ingrese con su correo o código. En cada ítem encontrará el video o las instrucciones, la herramienta que debe usar y el campo para el enlace de su entrega."
+    },
+    {
+     "minuto": "12:30–14:00",
+     "segmento": "Diploma",
+     "pantalla": "Vista de la plantilla del diploma.",
+     "narracion": "Cuando complete 24 de 24 horas con los tres cuestionarios aprobados, el aula emitirá su diploma de inmediato, con folio y fecha."
+    },
+    {
+     "minuto": "14:00–15:00",
+     "segmento": "Cierre",
+     "pantalla": "Datos de contacto del tutor: [nombre y correo del tutor].",
+     "narracion": "Empiece por la etapa de Creación. Ante cualquier duda, escriba a su tutor desde el aula."
+    }
+   ],
+   "objetivo": "Que la persona participante conozca el propósito del curso, la ruta de 4 bloques (12 horas teóricas y 12 prácticas), las reglas de cómputo de horas, el papel del tutor y la forma de obtener el diploma.",
+   "estado": "Video tutorial disponible (3:09)"
+  },
+  "V1": {
+   "id": "V1",
+   "titulo": "Ruta de atención en la etapa de Creación",
+   "escaleta": [
+    {
+     "minuto": "00:00–01:30",
+     "segmento": "Apertura y objetivo",
+     "pantalla": "Título; objetivo de la etapa.",
+     "narracion": "En esta etapa aprenderá a recibir a una persona con una idea o un negocio que empieza, a diagnosticar su situación, a ordenar su modelo de negocio y a abrir su expediente en el CDE."
+    },
+    {
+     "minuto": "01:30–04:00",
+     "segmento": "Quién llega a esta etapa",
+     "pantalla": "Dato del Producto 2: 25.3 % de los negocios encuestados en etapa inicial.",
+     "narracion": "Del diagnóstico de 87 negocios de Chalatenango, uno de cada cuatro está en etapa inicial y la mayoría vende hasta 500 dólares al mes o todavía no vende."
+    },
+    {
+     "minuto": "04:00–08:00",
+     "segmento": "Ruta de atención",
+     "pantalla": "Diagrama de flujo de la etapa.",
+     "narracion": "La ruta tiene cinco pasos: ingreso, diagnóstico inicial, lienzo de modelo de negocio, validación con clientes y apertura del expediente con el próximo paso."
+    },
+    {
+     "minuto": "08:00–12:00",
+     "segmento": "Ficha de diagnóstico inicial",
+     "pantalla": "Recorrido por la ficha CH-1, sección por sección.",
+     "narracion": "La ficha registra los datos del negocio, su situación, el perfil emprendedor y las necesidades prioritarias. Al final, el asesor asigna la etapa y justifica la decisión con los datos registrados."
+    },
+    {
+     "minuto": "12:00–14:30",
+     "segmento": "Perfil emprendedor",
+     "pantalla": "Tabla de seis competencias con escala de 1 a 4.",
+     "narracion": "El perfil no califica a la persona: identifica qué competencias apoyar. Pregunte por ejemplos concretos antes de asignar el nivel."
+    },
+    {
+     "minuto": "14:30–19:00",
+     "segmento": "Lienzo de modelo de negocio",
+     "pantalla": "Lienzo de nueve bloques; caso de ejemplo.",
+     "narracion": "Empiece por los clientes y la propuesta de valor. Después complete canales, relación e ingresos; por último, recursos, actividades, socios y costos."
+    },
+    {
+     "minuto": "19:00–22:00",
+     "segmento": "Validación con emprendedores",
+     "pantalla": "Tarjeta de la reunión de validación; bitácora CH-8.",
+     "narracion": "En el taller T1 aplicará la ficha y el lienzo con dos o tres emprendedores reales. Registre lo que ellos dicen, no lo que usted supone."
+    },
+    {
+     "minuto": "22:00–24:00",
+     "segmento": "Expediente y cierre",
+     "pantalla": "Registro CH-7; actividades A1 y A2.",
+     "narracion": "Cada caso se abre con un código en el registro de expedientes. Ahora realice las actividades A1 y A2 y el cuestionario de la etapa."
+    }
+   ],
+   "objetivo": "Que el participante aplique la ruta de atención de la etapa de Creación: diagnóstico de la idea, perfil emprendedor y lienzo de modelo de negocio, y abra el expediente del caso.",
+   "estado": "Video tutorial disponible (2:00)"
+  },
+  "V2": {
+   "id": "V2",
+   "titulo": "Ruta de formalización de la MIPYME",
+   "escaleta": [
+    {
+     "minuto": "00:00–01:30",
+     "segmento": "Apertura y objetivo",
+     "pantalla": "Título; objetivo de la etapa.",
+     "narracion": "En esta etapa orientará a un negocio que ya vende sobre los trámites que necesita y preparará con él un plan de negocio básico."
+    },
+    {
+     "minuto": "01:30–03:30",
+     "segmento": "Situación en Chalatenango",
+     "pantalla": "Dato del Producto 2: 65.5 % opera sin registro tributario.",
+     "narracion": "Dos de cada tres negocios encuestados operan sin registro tributario y pocos usan software contable o factura electrónica."
+    },
+    {
+     "minuto": "03:30–07:00",
+     "segmento": "Persona natural o persona jurídica",
+     "pantalla": "Tabla comparativa.",
+     "narracion": "En la persona natural, el propietario responde con su patrimonio. En la persona jurídica, la sociedad tiene patrimonio propio. La elección define el orden de los trámites."
+    },
+    {
+     "minuto": "07:00–12:00",
+     "segmento": "Registros tributarios y mercantiles",
+     "pantalla": "Esquema: Hacienda (NIT, NRC, DTE) y CNR (matrícula, registro de comercio).",
+     "narracion": "El NIT y el registro de contribuyente de IVA se gestionan en el Ministerio de Hacienda; para personas naturales, el DUI homologado funciona como NIT. La matrícula de empresa se inscribe en el Registro de Comercio del Centro Nacional de Registros."
+    },
+    {
+     "minuto": "12:00–15:00",
+     "segmento": "Alcaldía, ISSS, AFP y permisos sectoriales",
+     "pantalla": "Esquema por institución.",
+     "narracion": "La alcaldía otorga la inscripción y el permiso de funcionamiento. Si el negocio contrata personal, se inscribe como patrono en el ISSS y en una AFP. Algunas actividades requieren permisos sanitarios o ambientales."
+    },
+    {
+     "minuto": "15:00–18:00",
+     "segmento": "Hoja de ruta de formalización",
+     "pantalla": "Recorrido por CH-3.",
+     "narracion": "Ordene los trámites según su dependencia. Verifique requisitos, costos y plazos con cada institución al momento de la asesoría."
+    },
+    {
+     "minuto": "18:00–23:00",
+     "segmento": "Plan de negocio básico",
+     "pantalla": "Hoja CH-4: costos, punto de equilibrio, flujo de caja.",
+     "narracion": "Calcule el costo unitario, fije el precio y obtenga el punto de equilibrio: costos fijos entre el margen unitario. El flujo de caja de seis meses muestra si habrá faltantes de efectivo."
+    },
+    {
+     "minuto": "23:00–26:00",
+     "segmento": "Taller, campo y cierre",
+     "pantalla": "Tarjetas T2 y C2.",
+     "narracion": "En el taller T2 acompañará una asesoría de formalización, y en el campo armará la carpeta del primer trámite. Ahora realice A3, A4 y el cuestionario de la etapa."
+    }
+   ],
+   "objetivo": "Que el participante oriente a un negocio en operación sobre los trámites de formalización y prepare con él la hoja de ruta, el plan de negocio básico y la carpeta de requisitos.",
+   "estado": "Video tutorial disponible (1:59)"
+  },
+  "V3": {
+   "id": "V3",
+   "titulo": "Consolidación y crecimiento de la MIPYME",
+   "escaleta": [
+    {
+     "minuto": "00:00–01:30",
+     "segmento": "Apertura y objetivo",
+     "pantalla": "Título; objetivo de la etapa.",
+     "narracion": "En esta etapa trabajará con negocios formales que buscan crecer o venderles a empresas e instituciones."
+    },
+    {
+     "minuto": "01:30–03:30",
+     "segmento": "Situación en Chalatenango",
+     "pantalla": "Dato del Producto 2: 80.5 % vende solo al consumidor final; 60.9 % cita plazos de pago de 30 a 90 días.",
+     "narracion": "La mayoría de los negocios vende solo al consumidor final. Para venderles a empresas, la barrera más citada son los plazos de pago de 30 a 90 días."
+    },
+    {
+     "minuto": "03:30–08:00",
+     "segmento": "Diagnóstico de madurez",
+     "pantalla": "Radar de seis áreas; ficha CH-5.",
+     "narracion": "El diagnóstico mide seis áreas en una escala de 1 a 4. El perfil muestra dónde están las brechas que limitan el crecimiento."
+    },
+    {
+     "minuto": "08:00–11:00",
+     "segmento": "Causa raíz y priorización",
+     "pantalla": "Ficha CH-10; matriz impacto-esfuerzo.",
+     "narracion": "Antes de definir una acción, pregunte por qué ocurre la brecha hasta llegar a una causa que el negocio pueda cambiar. Priorice las acciones de alto impacto y bajo esfuerzo."
+    },
+    {
+     "minuto": "11:00–15:00",
+     "segmento": "Plan de mejora de 90 días",
+     "pantalla": "Plantilla CH-6; ciclo planificar, hacer, verificar, actuar.",
+     "narracion": "Cada acción lleva responsable, fecha, indicador, línea base, meta y fuente de verificación. El avance se revisa a los 30, 60 y 90 días."
+    },
+    {
+     "minuto": "15:00–18:00",
+     "segmento": "Financiamiento",
+     "pantalla": "Esquema: destino del crédito, flujo de caja, capacidad de pago.",
+     "narracion": "Antes de orientar una solicitud de crédito, verifique con el flujo de caja que la cuota es pagable y que el destino del crédito responde al plan."
+    },
+    {
+     "minuto": "18:00–22:00",
+     "segmento": "Vinculación proveedor-comprador",
+     "pantalla": "Ficha CH-11; requisitos del comprador.",
+     "narracion": "Según la estrategia del Producto 1, el CDE prepara al negocio para cumplir lo que pide el comprador: volumen, calidad, plazos, condiciones de pago y factura electrónica."
+    },
+    {
+     "minuto": "22:00–25:00",
+     "segmento": "Taller integrador y cierre",
+     "pantalla": "Tarjeta T3; diploma.",
+     "narracion": "En el taller T3 presentará los planes de mejora a dos o tres empresarios y registrará sus observaciones. Con ese taller completa sus 24 horas."
+    }
+   ],
+   "objetivo": "Que el participante aplique el diagnóstico de madurez empresarial, formule un plan de mejora de 90 días con indicadores y lo valide con empresarios.",
+   "estado": "Video tutorial disponible (1:52)"
+  }
+ },
+ "lineamientos_video": [
+  "Formato horizontal 16:9, 1920 × 1080; narración en voz y subtítulos en español.",
+  "Identidad gráfica del ITCHA y franja de la Iniciativa DINAMICA en la apertura y el cierre.",
+  "Recursos en pantalla: figuras y plantillas de los manuales de procedimientos y de la caja de herramientas.",
+  "Cada video se publica en el aula virtual; el enlace y el código QR se agregan a los manuales al publicarlo.",
+  "Los datos que se citan provienen del Producto 2 de la consultoría (diagnóstico de 87 negocios de Chalatenango)."
+ ],
+ "herramientas_plantilla": {
+  "CH-1": "/herramientas/CH-1.html",
+  "CH-2": "/herramientas/CH-2.html",
+  "CH-3": "/herramientas/CH-3.html",
+  "CH-4": "/herramientas/CH-4.html",
+  "CH-5": "/herramientas/CH-5.html",
+  "CH-6": "/herramientas/CH-6.html",
+  "CH-7": "/herramientas/CH-7.html",
+  "CH-8": "/herramientas/CH-8.html",
+  "CH-9": "/herramientas/CH-9.html",
+  "CH-10": "/herramientas/CH-10.html",
+  "CH-11": "/herramientas/CH-11.html"
+ }
+}

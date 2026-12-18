@@ -1,0 +1,836 @@
+{
+  "curso": {
+    "id": "CDE-ITCHA-CV24",
+    "titulo": "Atención emprendedora por etapas: Creación, Formalización y Consolidación",
+    "titulo_corto": "Capacitación virtual de 24 horas",
+    "institucion": "Instituto Tecnológico de Chalatenango (ITCHA)",
+    "centro": "Centro de Desarrollo Empresarial CDE-ITCHA",
+    "iniciativa": "Iniciativa DINAMICA",
+    "nota_minima": 7,
+    "horas_total": 24,
+    "folio_prefijo": "CDE-ITCHA-CV24",
+    "modalidad": "Virtual",
+    "placeholder_video": "[enlace del video en la plataforma]",
+    "fecha_contenido": "2026-12-14"
+  },
+  "firmantes": [
+    {
+      "id": "director",
+      "nombre": "Ing. Ernesto Guillén",
+      "cargo": "Director General, ITCHA"
+    },
+    {
+      "id": "responsable",
+      "nombre": "Jaime Rivera",
+      "cargo": "Responsable, Iniciativa DINAMICA y Facilitador"
+    }
+  ],
+  "etapas": [
+    {
+      "id": "E1",
+      "nombre": "Creación",
+      "horas": "1–8",
+      "objetivo": "Que el participante aplique la ruta de atención de la etapa de Creación: diagnóstico de la idea, perfil emprendedor y lienzo de modelo de negocio, y abra el expediente del caso.",
+      "color": "#2E558A"
+    },
+    {
+      "id": "E2",
+      "nombre": "Formalización",
+      "horas": "9–16",
+      "objetivo": "Que el participante oriente a un negocio en operación sobre los trámites de formalización y prepare con él la hoja de ruta, el plan de negocio básico y la carpeta de requisitos.",
+      "color": "#1F7A6B"
+    },
+    {
+      "id": "E3",
+      "nombre": "Consolidación",
+      "horas": "17–24",
+      "objetivo": "Que el participante aplique el diagnóstico de madurez empresarial, formule un plan de mejora de 90 días con indicadores y lo valide con empresarios.",
+      "color": "#8A5A12"
+    }
+  ],
+  "tipos": {
+    "video": {
+      "nombre": "Video tutorial",
+      "color": "#2E558A",
+      "regla": "2 horas por video"
+    },
+    "actividad": {
+      "nombre": "Actividad",
+      "color": "#C4A43C",
+      "regla": "1 hora por actividad"
+    },
+    "taller": {
+      "nombre": "Taller aplicado",
+      "color": "#1F7A6B",
+      "regla": "10 horas en total (T1 3, T2 3, T3 4)"
+    },
+    "campo": {
+      "nombre": "Práctica de campo",
+      "color": "#8A5A12",
+      "regla": "2 horas en total (C1, C2)"
+    }
+  },
+  "induccion": {
+    "id": "V0",
+    "titulo": "Inducción al curso y uso del aula virtual",
+    "minutos": 15,
+    "detalle": "Presenta el propósito del curso, la ruta de 24 horas, las reglas de cómputo de horas, el papel del tutor y la forma de obtener el diploma. No suma horas al cómputo de 24.",
+    "url": ""
+  },
+  "items": [
+    {
+      "id": "V1",
+      "etapa": "E1",
+      "tipo": "video",
+      "horas": 2,
+      "h_ini": 1,
+      "h_fin": 2,
+      "titulo": "Ruta de atención en la etapa de Creación",
+      "detalle": "Diagnóstico de la idea de negocio, perfil emprendedor y lienzo de modelo de negocio.",
+      "producto": "Registro de reproducción completa en la plataforma.",
+      "verifica": "Tutor marca «Visto» con fecha.",
+      "check": null,
+      "quiz": null,
+      "herramientas": [],
+      "url": ""
+    },
+    {
+      "id": "A1",
+      "etapa": "E1",
+      "tipo": "actividad",
+      "horas": 1,
+      "h_ini": 3,
+      "h_fin": 3,
+      "titulo": "Ficha de diagnóstico inicial aplicada a un caso",
+      "detalle": "Aplicar la ficha de diagnóstico inicial (herramienta CH-1) a un caso real o simulado y subir la ficha completa.",
+      "producto": "Ficha CH-1 completa.",
+      "verifica": "Tutor califica con la rúbrica y marca «Aprobada».",
+      "check": null,
+      "quiz": null,
+      "herramientas": [
+        "CH-1"
+      ],
+      "url": ""
+    },
+    {
+      "id": "A2",
+      "etapa": "E1",
+      "tipo": "actividad",
+      "horas": 1,
+      "h_ini": 4,
+      "h_fin": 4,
+      "titulo": "Lienzo de modelo de negocio y cuestionario de la etapa",
+      "detalle": "Completar el lienzo (CH-2) del mismo caso y responder el cuestionario de 10 preguntas de la etapa de Creación.",
+      "producto": "Lienzo CH-2 y cuestionario C1.",
+      "verifica": "Rúbrica aprobada y cuestionario con nota mínima 7/10.",
+      "check": null,
+      "quiz": "Q1",
+      "herramientas": [
+        "CH-2"
+      ],
+      "url": ""
+    },
+    {
+      "id": "T1",
+      "etapa": "E1",
+      "tipo": "taller",
+      "horas": 3,
+      "h_ini": 5,
+      "h_fin": 7,
+      "titulo": "Taller aplicado: validación con 2 o 3 emprendedores",
+      "detalle": "Hora 5: preparar la reunión y convocar de 2 a 3 emprendedores reales. Horas 6 y 7: reunión de validación de 2 horas en la que se aplican la ficha CH-1 y el lienzo CH-2 y se registran observaciones.",
+      "producto": "Lista de asistencia (CH-9), fichas CH-1 y CH-2 aplicadas y bitácora de validación (CH-8).",
+      "verifica": "Tutor evaluador verifica la evidencia y marca el check.",
+      "check": "Reunión de validación con emprendedores realizada",
+      "quiz": null,
+      "herramientas": [
+        "CH-1",
+        "CH-2",
+        "CH-8",
+        "CH-9"
+      ],
+      "url": ""
+    },
+    {
+      "id": "C1",
+      "etapa": "E1",
+      "tipo": "campo",
+      "horas": 1,
+      "h_ini": 8,
+      "h_fin": 8,
+      "titulo": "Práctica de campo: registro del expediente",
+      "detalle": "Abrir el expediente de uno de los casos atendidos en el registro de expedientes (CH-7).",
+      "producto": "Fila del registro CH-7 con código de expediente.",
+      "verifica": "Tutor evaluador verifica y marca el check.",
+      "check": "Expediente abierto y registrado",
+      "quiz": null,
+      "herramientas": [
+        "CH-7"
+      ],
+      "url": ""
+    },
+    {
+      "id": "V2",
+      "etapa": "E2",
+      "tipo": "video",
+      "horas": 2,
+      "h_ini": 9,
+      "h_fin": 10,
+      "titulo": "Ruta de formalización de la MIPYME",
+      "detalle": "Registro de Comercio (CNR), NIT y NRC (Ministerio de Hacienda), permisos de la alcaldía, inscripción en ISSS y AFP, permisos sectoriales, y diferencias entre persona natural y persona jurídica.",
+      "producto": "Registro de reproducción completa en la plataforma.",
+      "verifica": "Tutor marca «Visto» con fecha.",
+      "check": null,
+      "quiz": null,
+      "herramientas": [],
+      "url": ""
+    },
+    {
+      "id": "A3",
+      "etapa": "E2",
+      "tipo": "actividad",
+      "horas": 1,
+      "h_ini": 11,
+      "h_fin": 11,
+      "titulo": "Hoja de ruta de formalización con lista de verificación",
+      "detalle": "Elaborar la hoja de ruta de formalización (CH-3) de un caso, con trámites, orden, institución, costo estimado y plazo.",
+      "producto": "Hoja de ruta CH-3 completa.",
+      "verifica": "Tutor califica con la rúbrica y marca «Aprobada».",
+      "check": null,
+      "quiz": null,
+      "herramientas": [
+        "CH-3"
+      ],
+      "url": ""
+    },
+    {
+      "id": "A4",
+      "etapa": "E2",
+      "tipo": "actividad",
+      "horas": 1,
+      "h_ini": 12,
+      "h_fin": 12,
+      "titulo": "Plan de negocio básico en Excel y cuestionario de la etapa",
+      "detalle": "Completar en la hoja de cálculo CH-4 los costos, el punto de equilibrio y el flujo de caja de 6 meses del caso, y responder el cuestionario de 10 preguntas de Formalización.",
+      "producto": "Archivo CH-4 y cuestionario C2.",
+      "verifica": "Rúbrica aprobada y cuestionario con nota mínima 7/10.",
+      "check": null,
+      "quiz": "Q2",
+      "herramientas": [
+        "CH-4"
+      ],
+      "url": ""
+    },
+    {
+      "id": "T2",
+      "etapa": "E2",
+      "tipo": "taller",
+      "horas": 3,
+      "h_ini": 13,
+      "h_fin": 15,
+      "titulo": "Taller aplicado: acompañamiento de una asesoría de formalización",
+      "detalle": "Hora 13: revisar la documentación del negocio. Horas 14 y 15: acompañar una asesoría de formalización con el emprendedor, usando la hoja de ruta CH-3.",
+      "producto": "Hoja de ruta CH-3 revisada con el emprendedor y lista de asistencia (CH-9).",
+      "verifica": "Tutor evaluador verifica la evidencia y marca el check.",
+      "check": "Asesoría de formalización acompañada",
+      "quiz": null,
+      "herramientas": [
+        "CH-3",
+        "CH-9"
+      ],
+      "url": ""
+    },
+    {
+      "id": "C2",
+      "etapa": "E2",
+      "tipo": "campo",
+      "horas": 1,
+      "h_ini": 16,
+      "h_fin": 16,
+      "titulo": "Práctica de campo: carpeta de formalización",
+      "detalle": "Armar con el emprendedor la carpeta de requisitos (física o digital) para el primer trámite priorizado.",
+      "producto": "Carpeta con lista de requisitos marcada.",
+      "verifica": "Tutor evaluador verifica y marca el check.",
+      "check": "Carpeta de formalización armada",
+      "quiz": null,
+      "herramientas": [
+        "CH-3"
+      ],
+      "url": ""
+    },
+    {
+      "id": "V3",
+      "etapa": "E3",
+      "tipo": "video",
+      "horas": 2,
+      "h_ini": 17,
+      "h_fin": 18,
+      "titulo": "Consolidación y crecimiento de la MIPYME",
+      "detalle": "Diagnóstico empresarial, plan de mejora, opciones de financiamiento y vinculación proveedor-comprador según la estrategia del Producto 1.",
+      "producto": "Registro de reproducción completa en la plataforma.",
+      "verifica": "Tutor marca «Visto» con fecha.",
+      "check": null,
+      "quiz": null,
+      "herramientas": [],
+      "url": ""
+    },
+    {
+      "id": "A5",
+      "etapa": "E3",
+      "tipo": "actividad",
+      "horas": 1,
+      "h_ini": 19,
+      "h_fin": 19,
+      "titulo": "Diagnóstico de madurez empresarial",
+      "detalle": "Aplicar el diagnóstico de madurez (CH-5) a un negocio formal e interpretar el perfil por área.",
+      "producto": "Diagnóstico CH-5 con puntajes y perfil.",
+      "verifica": "Tutor califica con la rúbrica y marca «Aprobada».",
+      "check": null,
+      "quiz": null,
+      "herramientas": [
+        "CH-5"
+      ],
+      "url": ""
+    },
+    {
+      "id": "A6",
+      "etapa": "E3",
+      "tipo": "actividad",
+      "horas": 1,
+      "h_ini": 20,
+      "h_fin": 20,
+      "titulo": "Plan de mejora de 90 días con indicadores y cuestionario de la etapa",
+      "detalle": "Analizar la brecha principal con la ficha de causa raíz (CH-10), formular el plan de mejora de 90 días (CH-6) y responder el cuestionario de 10 preguntas de Consolidación.",
+      "producto": "Plan CH-6 y cuestionario C3.",
+      "verifica": "Rúbrica aprobada y cuestionario con nota mínima 7/10.",
+      "check": null,
+      "quiz": "Q3",
+      "herramientas": [
+        "CH-10",
+        "CH-6"
+      ],
+      "url": ""
+    },
+    {
+      "id": "T3a",
+      "etapa": "E3",
+      "tipo": "taller",
+      "horas": 3,
+      "h_ini": 21,
+      "h_fin": 23,
+      "titulo": "Taller integrador: validación del plan de mejora con 2 o 3 empresarios",
+      "detalle": "Hora 21: preparar la sesión. Horas 22 y 23: presentar los planes de mejora a 2 o 3 empresarios y recoger su valoración.",
+      "producto": "Lista de asistencia (CH-9), planes valorados y bitácora de validación (CH-8); ficha cliente-proveedor (CH-11) cuando aplique.",
+      "verifica": "Tutor evaluador verifica la evidencia y marca el check.",
+      "check": "Validación de plan de mejora con empresarios",
+      "quiz": null,
+      "herramientas": [
+        "CH-6",
+        "CH-8",
+        "CH-9",
+        "CH-11"
+      ],
+      "url": ""
+    },
+    {
+      "id": "T3b",
+      "etapa": "E3",
+      "tipo": "taller",
+      "horas": 1,
+      "h_ini": 24,
+      "h_fin": 24,
+      "titulo": "Taller integrador: registro de observaciones y cierre",
+      "detalle": "Hora 24: registrar las observaciones de los empresarios, los ajustes al plan y el cierre del caso.",
+      "producto": "Bitácora de validación (CH-8) con observaciones y plan CH-6 ajustado.",
+      "verifica": "Tutor evaluador verifica y marca el check.",
+      "check": "Observaciones registradas",
+      "quiz": null,
+      "herramientas": [
+        "CH-6",
+        "CH-8",
+        "CH-7"
+      ],
+      "url": ""
+    }
+  ],
+  "quizzes": {
+    "Q1": {
+      "titulo": "Cuestionario C1 · Etapa de Creación",
+      "etapa": "E1",
+      "item": "A2",
+      "preguntas": [
+        {
+          "pregunta": "¿Cuál es el propósito de la ficha de diagnóstico inicial?",
+          "opciones": [
+            "Calcular los impuestos del negocio",
+            "Determinar la etapa y las necesidades prioritarias del emprendimiento",
+            "Inscribir el negocio en el CNR",
+            "Aprobar un crédito"
+          ],
+          "correcta": 1,
+          "retro": "La ficha orienta la primera atención: etapa, perfil y necesidades."
+        },
+        {
+          "pregunta": "En el lienzo de modelo de negocio, la propuesta de valor describe:",
+          "opciones": [
+            "El listado de proveedores",
+            "El problema que se resuelve y por qué el cliente elegiría el producto",
+            "El capital inicial",
+            "El organigrama"
+          ],
+          "correcta": 1,
+          "retro": "La propuesta de valor responde por qué el cliente compraría."
+        },
+        {
+          "pregunta": "El bloque «segmentos de clientes» responde a la pregunta:",
+          "opciones": [
+            "¿Para quién se crea valor?",
+            "¿Cuánto cuesta producir?",
+            "¿Qué permisos se necesitan?",
+            "¿Quién financia?"
+          ],
+          "correcta": 0,
+          "retro": "Define a quién se dirige el negocio."
+        },
+        {
+          "pregunta": "¿Qué datos mínimos se registran al abrir un expediente?",
+          "opciones": [
+            "Solo el nombre del negocio",
+            "Contacto, etapa, resultado del diagnóstico, fecha y asesor responsable",
+            "Estados financieros auditados",
+            "Número de empleados únicamente"
+          ],
+          "correcta": 1,
+          "retro": "Estos datos permiten el seguimiento del caso."
+        },
+        {
+          "pregunta": "Una idea de negocio se considera validada cuando:",
+          "opciones": [
+            "El emprendedor está convencido",
+            "Hay evidencia de clientes reales dispuestos a comprar",
+            "Tiene logotipo",
+            "Un familiar la aprueba"
+          ],
+          "correcta": 1,
+          "retro": "La validación se apoya en evidencia del mercado."
+        },
+        {
+          "pregunta": "En la reunión de validación con emprendedores, el participante del CDE:",
+          "opciones": [
+            "Decide por el emprendedor",
+            "Aplica la ficha y el lienzo y registra observaciones",
+            "Cobra la asesoría",
+            "Solo observa sin registrar"
+          ],
+          "correcta": 1,
+          "retro": "El papel es aplicar herramientas y registrar."
+        },
+        {
+          "pregunta": "El perfil emprendedor sirve para:",
+          "opciones": [
+            "Identificar competencias y brechas de la persona y orientar la asesoría",
+            "Clasificar el negocio por tamaño fiscal",
+            "Calcular el precio",
+            "Tramitar el NIT"
+          ],
+          "correcta": 0,
+          "retro": "Orienta qué apoyo necesita la persona."
+        },
+        {
+          "pregunta": "Si el diagnóstico muestra que el negocio ya vende pero no tiene registro tributario, se deriva a:",
+          "opciones": [
+            "Creación",
+            "Formalización",
+            "Consolidación",
+            "Cierre"
+          ],
+          "correcta": 1,
+          "retro": "La falta de registros indica la etapa de Formalización."
+        },
+        {
+          "pregunta": "¿Cuántas horas suma el video V1 en el cómputo del curso?",
+          "opciones": [
+            "1 hora",
+            "2 horas",
+            "3 horas",
+            "No suma horas"
+          ],
+          "correcta": 1,
+          "retro": "Cada video suma 2 horas."
+        },
+        {
+          "pregunta": "El bloque «estructura de costos» del lienzo incluye:",
+          "opciones": [
+            "Los costos fijos y variables principales para operar",
+            "Solo el precio de venta",
+            "Las metas de ventas",
+            "Los datos del propietario"
+          ],
+          "correcta": 0,
+          "retro": "Recoge los costos necesarios para operar el modelo."
+        }
+      ]
+    },
+    "Q2": {
+      "titulo": "Cuestionario C2 · Etapa de Formalización",
+      "etapa": "E2",
+      "item": "A4",
+      "preguntas": [
+        {
+          "pregunta": "¿En qué institución se inscribe la matrícula de empresa en el Registro de Comercio?",
+          "opciones": [
+            "Ministerio de Hacienda",
+            "Centro Nacional de Registros (CNR)",
+            "ISSS",
+            "Alcaldía"
+          ],
+          "correcta": 1,
+          "retro": "El Registro de Comercio está a cargo del CNR."
+        },
+        {
+          "pregunta": "El NIT y el NRC (registro de contribuyente de IVA) se gestionan en:",
+          "opciones": [
+            "Ministerio de Hacienda",
+            "CNR",
+            "Ministerio de Trabajo",
+            "Alcaldía"
+          ],
+          "correcta": 0,
+          "retro": "Ambos registros son tributarios y corresponden a Hacienda."
+        },
+        {
+          "pregunta": "Para una persona natural, el documento que se utiliza como NIT es:",
+          "opciones": [
+            "El pasaporte",
+            "El DUI homologado",
+            "La licencia de conducir",
+            "La partida de nacimiento"
+          ],
+          "correcta": 1,
+          "retro": "El DUI homologado funciona como NIT para personas naturales."
+        },
+        {
+          "pregunta": "La inscripción patronal en el ISSS corresponde cuando:",
+          "opciones": [
+            "El negocio contrata personal",
+            "El negocio abre una cuenta bancaria",
+            "El negocio vende en línea",
+            "El negocio usa un local alquilado"
+          ],
+          "correcta": 0,
+          "retro": "La obligación nace al contratar trabajadores."
+        },
+        {
+          "pregunta": "El permiso o licencia de funcionamiento municipal se tramita en:",
+          "opciones": [
+            "La alcaldía del municipio donde opera el negocio",
+            "El CNR",
+            "Hacienda",
+            "El banco"
+          ],
+          "correcta": 0,
+          "retro": "Es un trámite municipal."
+        },
+        {
+          "pregunta": "Una diferencia entre persona natural y persona jurídica es que, en la persona jurídica:",
+          "opciones": [
+            "No se pagan impuestos",
+            "La sociedad tiene un patrimonio separado del de sus socios",
+            "No se lleva contabilidad",
+            "No se emiten facturas"
+          ],
+          "correcta": 1,
+          "retro": "La persona jurídica responde con su propio patrimonio."
+        },
+        {
+          "pregunta": "La fórmula del punto de equilibrio en unidades es:",
+          "opciones": [
+            "Costos fijos ÷ (precio − costo variable unitario)",
+            "Precio × unidades",
+            "Costos variables ÷ precio",
+            "Ventas − impuestos"
+          ],
+          "correcta": 0,
+          "retro": "Se divide el costo fijo entre el margen de contribución unitario."
+        },
+        {
+          "pregunta": "Costos fijos de US$600 al mes, precio de US$5 y costo variable de US$3. ¿Cuál es el punto de equilibrio?",
+          "opciones": [
+            "120 unidades",
+            "200 unidades",
+            "300 unidades",
+            "600 unidades"
+          ],
+          "correcta": 2,
+          "retro": "600 ÷ (5 − 3) = 300 unidades."
+        },
+        {
+          "pregunta": "El flujo de caja muestra:",
+          "opciones": [
+            "Las entradas y salidas de efectivo por periodo",
+            "El valor de la marca",
+            "El organigrama",
+            "Los permisos vigentes"
+          ],
+          "correcta": 0,
+          "retro": "Permite anticipar faltantes de efectivo."
+        },
+        {
+          "pregunta": "La hoja de ruta de formalización se ordena según:",
+          "opciones": [
+            "El gusto del asesor",
+            "El tipo de negocio, la dependencia entre trámites, el costo y el plazo",
+            "El orden alfabético de las instituciones",
+            "La fecha de nacimiento del propietario"
+          ],
+          "correcta": 1,
+          "retro": "Algunos trámites requieren otros previos."
+        }
+      ]
+    },
+    "Q3": {
+      "titulo": "Cuestionario C3 · Etapa de Consolidación",
+      "etapa": "E3",
+      "item": "A6",
+      "preguntas": [
+        {
+          "pregunta": "El diagnóstico de madurez empresarial evalúa:",
+          "opciones": [
+            "Solo las ventas del último mes",
+            "El nivel de gestión por áreas: comercial, operaciones, finanzas, talento, formalidad y digital",
+            "La edad del propietario",
+            "El número de redes sociales"
+          ],
+          "correcta": 1,
+          "retro": "Mide seis áreas de gestión."
+        },
+        {
+          "pregunta": "Un indicador bien formulado tiene:",
+          "opciones": [
+            "Solo un nombre",
+            "Línea base, meta, plazo y fuente de verificación",
+            "Un logotipo",
+            "Un responsable externo"
+          ],
+          "correcta": 1,
+          "retro": "Sin línea base y meta no se mide avance."
+        },
+        {
+          "pregunta": "El plan de mejora de 90 días contiene:",
+          "opciones": [
+            "Acciones priorizadas con responsable, fecha e indicador",
+            "Solo una lista de deseos",
+            "El historial del negocio",
+            "Los datos bancarios"
+          ],
+          "correcta": 0,
+          "retro": "Cada acción debe ser verificable."
+        },
+        {
+          "pregunta": "La vinculación proveedor-comprador busca:",
+          "opciones": [
+            "Preparar al negocio para cumplir requisitos de compradores: volumen, calidad, plazos y facturación",
+            "Eliminar intermediarios sin análisis",
+            "Vender solo al consumidor final",
+            "Bajar precios por debajo del costo"
+          ],
+          "correcta": 0,
+          "retro": "El comprador exige requisitos verificables."
+        },
+        {
+          "pregunta": "Según el diagnóstico del Producto 2, la barrera más citada para venderles a empresas es:",
+          "opciones": [
+            "La falta de logotipo",
+            "Los plazos de pago de 30 a 90 días",
+            "La distancia a San Salvador",
+            "La falta de redes sociales"
+          ],
+          "correcta": 1,
+          "retro": "El 60.9 % de los negocios encuestados citó los plazos de pago."
+        },
+        {
+          "pregunta": "Antes de orientar una solicitud de financiamiento, el CDE verifica:",
+          "opciones": [
+            "La capacidad de pago con el flujo de caja y el destino del crédito",
+            "Solo el monto deseado",
+            "El color del local",
+            "La antigüedad del teléfono"
+          ],
+          "correcta": 0,
+          "retro": "El flujo de caja indica si la cuota es pagable."
+        },
+        {
+          "pregunta": "Para priorizar las brechas del diagnóstico se recomienda:",
+          "opciones": [
+            "Atenderlas todas a la vez",
+            "Combinar el impacto esperado con el esfuerzo requerido",
+            "Elegir al azar",
+            "Atender solo la más barata"
+          ],
+          "correcta": 1,
+          "retro": "La matriz impacto-esfuerzo ordena las acciones."
+        },
+        {
+          "pregunta": "En el taller integrador, la validación con empresarios debe dejar registro de:",
+          "opciones": [
+            "Las observaciones y los ajustes al plan",
+            "Solo las fotografías",
+            "El menú del refrigerio",
+            "Nada, es informal"
+          ],
+          "correcta": 0,
+          "retro": "Las observaciones son evidencia del taller."
+        },
+        {
+          "pregunta": "El seguimiento de cartera del CDE se aplica de forma completa:",
+          "opciones": [
+            "Durante la inducción",
+            "Cuando el CDE está en operación y atiende casos de manera regular",
+            "Solo en la etapa de Creación",
+            "Nunca"
+          ],
+          "correcta": 1,
+          "retro": "En la capacitación se practica con casos."
+        },
+        {
+          "pregunta": "Un negocio formal que vende solo al consumidor final y quiere venderles a hoteles debe preparar primero:",
+          "opciones": [
+            "Ficha técnica, catálogo, capacidad de volumen y facturación electrónica",
+            "Un nuevo nombre comercial",
+            "Un local más grande",
+            "Un sitio web de alto costo"
+          ],
+          "correcta": 0,
+          "retro": "Son los requisitos que piden los compradores institucionales."
+        }
+      ]
+    }
+  },
+  "herramientas": [
+    {
+      "id": "CH-1",
+      "nombre": "Ficha de diagnóstico inicial",
+      "etapa": "Creación",
+      "uso": "Identificar la etapa del negocio, el perfil de la persona emprendedora y las necesidades prioritarias en la primera atención.",
+      "plena": false
+    },
+    {
+      "id": "CH-2",
+      "nombre": "Lienzo de modelo de negocio",
+      "etapa": "Creación",
+      "uso": "Ordenar en nueve bloques la propuesta de valor, los clientes, los canales, los ingresos y los costos.",
+      "plena": false
+    },
+    {
+      "id": "CH-3",
+      "nombre": "Hoja de ruta de formalización",
+      "etapa": "Formalización",
+      "uso": "Definir el orden de los trámites, la institución, los requisitos, el costo estimado y el plazo.",
+      "plena": false
+    },
+    {
+      "id": "CH-4",
+      "nombre": "Plan de negocio básico: costos, punto de equilibrio y flujo de caja",
+      "etapa": "Formalización",
+      "uso": "Calcular el costo unitario, el precio, el punto de equilibrio y el flujo de caja de seis meses.",
+      "plena": false
+    },
+    {
+      "id": "CH-5",
+      "nombre": "Diagnóstico de madurez empresarial",
+      "etapa": "Consolidación",
+      "uso": "Medir el nivel de gestión en seis áreas y ubicar las brechas que limitan el crecimiento.",
+      "plena": false
+    },
+    {
+      "id": "CH-6",
+      "nombre": "Plan de mejora de 90 días",
+      "etapa": "Consolidación",
+      "uso": "Convertir las brechas en acciones con responsable, fecha, indicador, línea base y meta.",
+      "plena": false
+    },
+    {
+      "id": "CH-7",
+      "nombre": "Registro de expedientes y seguimiento de cartera",
+      "etapa": "Todas",
+      "uso": "Llevar el control de los casos atendidos, su etapa, el asesor responsable, las atenciones y los indicadores de resultado.",
+      "plena": true
+    },
+    {
+      "id": "CH-8",
+      "nombre": "Bitácora de validación",
+      "etapa": "Creación y Consolidación",
+      "uso": "Registrar cada reunión de validación: participantes, hipótesis o propuesta revisada, hallazgos, ajustes acordados y evidencia.",
+      "plena": false
+    },
+    {
+      "id": "CH-9",
+      "nombre": "Lista de asistencia de taller y asesoría",
+      "etapa": "Todas",
+      "uso": "Dejar constancia de la asistencia a reuniones de validación y asesorías, con autorización de uso de datos.",
+      "plena": false
+    },
+    {
+      "id": "CH-10",
+      "nombre": "Ficha de causa raíz",
+      "etapa": "Consolidación",
+      "uso": "Analizar por qué ocurre una brecha del diagnóstico antes de definir la acción de mejora (cinco porqués).",
+      "plena": false
+    },
+    {
+      "id": "CH-11",
+      "nombre": "Ficha cliente-proveedor",
+      "etapa": "Consolidación",
+      "uso": "Comparar los requisitos de un comprador (volumen, calidad, plazos, pago, factura) con la capacidad actual del negocio proveedor.",
+      "plena": false
+    },
+    {
+      "id": "CH-12",
+      "nombre": "Registro de derivaciones y alertas",
+      "etapa": "Todas",
+      "uso": "Anotar los casos derivados a otras instituciones o etapas y las alertas de seguimiento (inactividad, metas no cumplidas).",
+      "plena": true
+    },
+    {
+      "id": "CH-13",
+      "nombre": "Lista de auditoría del expediente",
+      "etapa": "Todas",
+      "uso": "Verificar que cada expediente contiene los documentos mínimos de la etapa.",
+      "plena": true
+    },
+    {
+      "id": "CH-14",
+      "nombre": "Tablero de indicadores del CDE",
+      "etapa": "Todas",
+      "uso": "Consolidar los indicadores de resultado del CDE por etapa y periodo a partir del registro de expedientes.",
+      "plena": true
+    }
+  ],
+  "rubrica": {
+    "criterios": [
+      {
+        "nombre": "Completitud",
+        "descripcion": "Todos los campos de la herramienta están llenos con información del caso."
+      },
+      {
+        "nombre": "Aplicación al caso",
+        "descripcion": "La herramienta se aplicó a un negocio concreto y los datos son coherentes con ese negocio."
+      },
+      {
+        "nombre": "Análisis",
+        "descripcion": "Las conclusiones o decisiones se derivan de los datos registrados."
+      },
+      {
+        "nombre": "Evidencia y presentación",
+        "descripcion": "El archivo es legible, está identificado y se subió en el formato pedido."
+      }
+    ],
+    "niveles": [
+      "1 Insuficiente",
+      "2 En desarrollo",
+      "3 Adecuado",
+      "4 Destacado"
+    ],
+    "minimo": 11
+  }
+}

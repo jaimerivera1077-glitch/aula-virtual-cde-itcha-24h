@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: aula-virtual-cde-itcha
+    runtime: node
+    plan: free
+    buildCommand: npm ci --omit=dev || npm install --omit=dev
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: HOST
+        value: 0.0.0.0
